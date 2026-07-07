@@ -1,0 +1,89 @@
+{
+  "env": {
+    "CLAUDE_CODE_DISABLE_1M_CONTEXT": "false",
+    "CLAUDE_CODE_NO_FLICKER": "1"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(gh --version)",
+      "Bash(chmod +x /tmp/sapayth-recovery/dryrun.sh)",
+      "Bash(/tmp/sapayth-recovery/dryrun.sh)",
+      "Bash(chmod +x /tmp/sapayth-recovery/create-prs.sh)",
+      "Bash(bash /tmp/sapayth-recovery/create-prs.sh)",
+      "WebSearch",
+      "WebFetch(domain:www.iqair.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:papers.ssrn.com)",
+      "WebFetch(domain:ieeexplore.ieee.org)",
+      "WebFetch(domain:link.springer.com)",
+      "WebFetch(domain:arxiv.org)",
+      "WebFetch(domain:moef.portal.gov.bd)",
+      "WebFetch(domain:www.researchsquare.com)",
+      "WebFetch(domain:data.mendeley.com)",
+      "WebFetch(domain:www.sciencedirect.com)",
+      "WebFetch(domain:www.techrxiv.org)",
+      "WebFetch(domain:www.mdpi.com)",
+      "WebFetch(domain:doi.org)",
+      "WebFetch(domain:pmc.ncbi.nlm.nih.gov)",
+      "WebFetch(domain:www.nature.com)",
+      "WebFetch(domain:ar.iub.edu.bd)",
+      "WebFetch(domain:www.unicef.org)",
+      "WebFetch(domain:www.researchgate.net)",
+      "WebFetch(domain:econpapers.repec.org)",
+      "WebFetch(domain:www.academia.edu)",
+      "WebFetch(domain:www.unicefventurefund.org)",
+      "WebFetch(domain:www.intechopen.com)",
+      "WebFetch(domain:www.worldbank.org)",
+      "Bash(mkdir -p docs/papers/pdf docs/papers/md)",
+      "Bash(cp \"6b268198f5974e29abbc1ecfe161b703.pdf\" docs/papers/pdf/desai-xai-air-quality.pdf)",
+      "Bash(cp \"AQI_RA_research_Proposal.pdf\" docs/papers/pdf/template-aqi-polaris-proposal.pdf)",
+      "Bash(cp \"Proposal_crop_Disease \\(2\\) \\(1\\).pdf\" docs/papers/pdf/template-crop-disease-proposal.pdf)",
+      "Bash(python3 -)",
+      "Bash(python3 -c \"import matplotlib; print\\('mpl', matplotlib.__version__\\)\")",
+      "Bash(python3 build/build_pdf.py)",
+      "Bash(xargs ls -1)",
+      "Bash(wp plugin *)",
+      "Bash(grep -E \"^d|\\\\.php$|package.json\")",
+      "Bash(php -l includes/Analytics.php)",
+      "Bash(php -l wedocs.php)"
+    ],
+    "additionalDirectories": [
+      "/tmp/sapayth-recovery",
+      "/private/tmp/sapayth-recovery"
+    ]
+  },
+  "enabledPlugins": {
+    "superpowers@claude-plugins-official": false,
+    "caveman@caveman": true,
+    "code-review@claude-plugins-official": false,
+    "figma@claude-plugins-official": true,
+    "typescript-lsp@claude-plugins-official": true,
+    "php-lsp@claude-plugins-official": true
+  },
+  "extraKnownMarketplaces": {
+    "caveman": {
+      "source": {
+        "source": "github",
+        "repo": "juliusbrussee/caveman"
+      }
+    }
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "~/.claude/statusline.sh",
+    "padding": 1,
+    "refreshInterval": 10000
+  },
+  "effortLevel": "high",
+  "voice": {
+    "enabled": true,
+    "mode": "hold"
+  },
+  "showThinkingSummaries": true,
+  "skipDangerousModePermissionPrompt": true,
+  "theme": "light",
+  "verbose": true,
+  "inputNeededNotifEnabled": true,
+  "agentPushNotifEnabled": true,
+  "voiceEnabled": true
+}
